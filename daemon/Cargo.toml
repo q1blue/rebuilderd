@@ -21,7 +21,7 @@ assets = [
 [dependencies]
 actix-web = "4.1.0"
 chrono = { version = "0.4.19", features=["serde"] }
-diesel = { version = "1.4.8", features = ["sqlite", "r2d2", "chrono"] }
+diesel = { version = "2.3.7", features = ["sqlite", "r2d2", "chrono"] }
 diesel_migrations = { version = "1.4.0", features = ["sqlite"] }
 dirs-next = "2.0.0"
 dotenv = "0.15.0"
